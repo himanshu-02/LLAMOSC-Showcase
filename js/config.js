@@ -14,7 +14,7 @@ export const SITE_CONFIG = {
     { name: "Bradly Alicea‡", affiliation: "Orthogonal Research and Education Laboratory, Champaign-Urbana, IL", url: "mailto:bradly.alicea@outlook.com" },
   ],
   affiliationsNote:
-    "Orthogonal Research and Education Laboratory  ·  * Veermata Jijabai Technological Institute (VJTI), Mumbai, India  ·  † University of California, San Diego, CA  ·  ‡ OpenWorm Foundation, Boston, MA & University of Illinois Urbana-Champaign, IL",
+    "Orthogonal Research and Education Laboratory  ·  * Veermata Jijabai Technological Institute (VJTI), Mumbai, India  ·  † JOPRO, Boston, MA & University of California, San Diego, La Jolla, CA  ·  ‡ OpenWorm Foundation, Boston, MA & University of Illinois Urbana-Champaign, IL",
   links: {
     paperPdf: "https://openreview.net/forum?id=0pPqnpXQWx",
     githubRepo: "https://github.com/OREL-group/LLAMOSC",
