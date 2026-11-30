@@ -16,17 +16,18 @@ export const SITE_CONFIG = {
   affiliationsNote:
     "Orthogonal Research and Education Laboratory  ·  * Veermata Jijabai Technological Institute (VJTI), Mumbai, India  ·  † University of California, San Diego, CA  ·  ‡ OpenWorm Foundation, Boston, MA & University of Illinois Urbana-Champaign, IL",
   links: {
-    paperPdf: "assets/Governance_as_a_Safety_Net___An_LLM_Agent_Based_Study_of_Open_Source_Community_Sustainability.pdf",
+    paperPdf: "https://openreview.net/forum?id=0pPqnpXQWx",
     githubRepo: "https://github.com/OREL-group/LLAMOSC",
     showcaseRepo: "https://github.com/himanshu-02/LLAMOSC-Showcase",
     datasetUrl: "https://github.com/OREL-group/LLAMOSC",
   },
-  bibtex: `@inproceedings{citation_key_placeholder,
-  title     = {[Paper Title Placeholder]},
-  author    = {[Author Names Placeholder]},
-  booktitle = {[Venue / Workshop Placeholder]},
-  year      = {[Year]},
-  url       = {[URL Placeholder]}
+  bibtex: `@inproceedings{
+bastawala2026governance,
+title={Governance as a Safety Net : An {LLM} Agent-Based Study of Open-Source Community Sustainability},
+author={Sarrah Bastawala and Himanshu Chougule and Jesse Parent and Bradly Alicea},
+booktitle={Second Workshop on Large Language Models for Social Reasoning and Simulation},
+year={2026},
+url={https://openreview.net/forum?id=0pPqnpXQWx}
 }`,
 };
 
